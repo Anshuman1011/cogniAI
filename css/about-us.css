@@ -1,0 +1,397 @@
+/* About Us page – layout and subtle pop-out animation */
+
+.page-about {
+  background: #fff;
+}
+
+.about-page-main {
+  padding-bottom: 0;
+}
+
+/* Hero */
+.about-hero {
+  position: relative;
+  background: #f8f8fc;
+  padding: 64px 24px 56px;
+  text-align: center;
+}
+
+.about-hero-bg {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.02) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.about-hero-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle, rgba(147, 112, 219, 0.12) 1px, transparent 1px);
+  background-size: 20px 20px;
+  background-position: 0 0;
+}
+
+.about-hero-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.pill-hero {
+  display: inline-block;
+  margin-bottom: 16px;
+  padding: 8px 18px;
+  font-size: 13px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #5A2C8A;
+  background: rgba(139, 92, 246, 0.2);
+  border-radius: 24px;
+}
+
+.about-hero-title {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 0 0 8px;
+  font-size: 36px;
+  font-weight: 700;
+  color: #2d2d3a;
+}
+
+.about-hero-logo-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  color: #8b5cf6;
+  background: rgba(139, 92, 246, 0.15);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.about-hero-tagline {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 400;
+  color: #666;
+}
+
+/* Section container */
+.about-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 24px 64px;
+}
+
+.about-section {
+  padding-top: 48px;
+}
+
+.about-heading {
+  margin: 0 0 8px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #2d2d3a;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.about-heading-underline {
+  display: block;
+  width: 48px;
+  height: 2px;
+  background: #5A2C8A;
+  margin-bottom: 0;
+}
+
+/* WHO WE ARE two-column */
+.who-we-are-container {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 48px;
+  align-items: start;
+  padding-bottom: 64px;
+}
+
+.who-we-are-left .about-heading-underline {
+  margin-bottom: 0;
+}
+
+.who-we-are-right .about-text {
+  margin: 0;
+  padding-top: 0;
+}
+
+/* Our Mission card (horizontal: image left, content right) */
+.our-mission-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  background: #fafafa;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+  align-items: center;
+  min-height: 380px;
+}
+
+.our-mission-card-image {
+  height: 100%;
+  min-height: 380px;
+  background: #eee;
+}
+
+.our-mission-card-image .our-mission-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.our-mission-card-content {
+  padding: 48px 40px;
+}
+
+.pill-focus {
+  display: inline-block;
+  padding: 6px 14px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #fff;
+  background: #5A2C8A;
+  border-radius: 20px;
+  margin-bottom: 16px;
+}
+
+.our-mission-heading {
+  margin: 0 0 16px;
+  font-size: 24px;
+  color: #2d2d3a;
+  text-transform: none;
+}
+
+.our-mission-card-content .about-text {
+  margin: 0;
+}
+
+.about-text {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.65;
+  color: #555;
+}
+
+/* Our Mission image (legacy / fallback) */
+.our-mission-image-wrap {
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 24px;
+  background: #eee;
+}
+
+.our-mission-image {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.our-mission .pill {
+  margin-bottom: 12px;
+}
+
+/* What We Do */
+.what-we-do-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin: 24px 0 40px;
+}
+
+.what-we-do-item {
+  border-radius: 10px;
+  overflow: hidden;
+  background: #f0f0f0;
+}
+
+.what-we-do-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+.about-cta-wrap {
+  text-align: center;
+}
+
+.btn-about-cta {
+  padding: 14px 32px;
+  font-size: 16px;
+}
+
+/* Book a Strategy Call – above footer */
+.book-strategy-section {
+  position: relative;
+  margin: 0 24px 24px;
+  border-radius: 16px 16px 0 0;
+  overflow: hidden;
+  min-height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 -4px 24px rgba(0, 0, 0, 0.15);
+}
+
+.book-strategy-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  background-color: #2a2a2a;
+}
+
+.book-strategy-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.book-strategy-inner {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 64px 24px;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.book-strategy-title {
+  margin: 0 0 16px;
+  font-size: 36px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.book-strategy-tagline {
+  margin: 0 0 28px;
+  font-size: 18px;
+  font-weight: 400;
+  color: #fff;
+  line-height: 1.5;
+}
+
+.book-strategy-btn {
+  padding: 14px 28px;
+  font-size: 16px;
+  border-radius: 8px;
+  color: #fff;
+  border: none;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.book-strategy-btn:hover {
+  opacity: 0.95;
+}
+
+/* Footer about variant */
+.footer-about .footer-links {
+  grid-template-columns: repeat(4, 1fr);
+  max-width: none;
+}
+
+.footer-address {
+  margin: 0 0 20px;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--footer-link);
+  line-height: 1.5;
+}
+
+.footer-bottom-centered {
+  flex-direction: column;
+  text-align: center;
+  gap: 8px;
+}
+
+.footer-bottom-centered .footer-legal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.footer-sep {
+  margin: 0 4px;
+  color: var(--footer-copy);
+}
+
+/* ----- Subtle pop-out animation ----- */
+.animate-pop {
+  opacity: 0;
+  transform: scale(0.98) translateY(8px);
+  transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+
+.animate-pop.visible {
+  opacity: 1;
+  transform: scale(1) translateY(0);
+}
+
+.about-hero.animate-pop { transition-delay: 0.05s; }
+.who-we-are.animate-pop { transition-delay: 0.1s; }
+.our-mission.animate-pop { transition-delay: 0.15s; }
+.what-we-do.animate-pop { transition-delay: 0.2s; }
+.book-strategy-section.animate-pop { transition-delay: 0.1s; }
+
+@media (max-width: 768px) {
+  .about-hero-title {
+    font-size: 28px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .who-we-are-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .our-mission-card {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .our-mission-card-image {
+    min-height: 260px;
+  }
+
+  .our-mission-card-content {
+    padding: 32px 24px;
+  }
+
+  .what-we-do-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-about .footer-links {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-about .footer-links {
+    grid-template-columns: 1fr;
+  }
+}
